@@ -210,7 +210,7 @@ docker-compose down
 
 ## Authors
 
-- [@himanshubaurai](https://github.com/HimanshuBaurai)
+- [@Kanhaiya Singh](https://github.com/kanha-iya)
 
 ## Contributing
 
